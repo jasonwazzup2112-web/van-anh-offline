@@ -1,2 +1,27 @@
-# van-anh-offline
-Vân Ảnh · Shinobi | Bản chơi thử ngoại tuyến cho Windows 64-bit
+# Vân Ảnh · Shinobi
+
+**[Tải bản chơi đơn mới nhất](https://github.com/jasonwazzup2112-web/van-anh-offline/releases/latest)**
+
+### Cách chơi trên Windows 64-bit
+
+Tải **cả hai tệp ZIP** dưới đây. Không cần tài khoản, máy chủ hay cấu hình mạng.
+
+1. **[Tải trò chơi](https://github.com/jasonwazzup2112-web/van-anh-offline/releases/download/windows-offline-j/VanAnh-Offline-J-01-Game.zip)** · VanAnh-Offline-J-01-Game.zip
+2. **[Tải dữ liệu làng](https://github.com/jasonwazzup2112-web/van-anh-offline/releases/download/windows-offline-j/VanAnh-Offline-J-02-Data.zip)** · VanAnh-Offline-J-02-Data.zip
+
+1. Tạo một thư mục trống. Chọn **Giải nén tất cả** cho từng ZIP, trỏ **cả hai về cùng một thư mục đích**.
+2. Mở **VanAnh-Offline → VanAnh.exe**. Không chạy từ bên trong tệp ZIP. Nếu máy thiếu Microsoft Visual C++, dùng tệp `Engine/Extras/Redist/en-us/vc_redist.x64.exe` trong gói.
+3. Tạo nhân vật và theo **Thư nhập học** ngoài cổng nam. **F3** mở hành trình, **F4** xem hồ sơ và lưu ngay. Hãy giữ lại thư mục lưu nhân vật khi nâng cấp.
+
+Các liên kết *Source code* do GitHub tự tạo chỉ chứa hướng dẫn.
+
+### Những bước đầu tiên
+
+- **Tab** mở trình đơn. Tìm cô Lam tại Học viện, nhận **Giấy chakra**, mở túi bằng **B**, chọn giấy rồi bấm **Dùng**. Khi nhận bản chép, vào túi và chọn trục theo tên thuật rồi bấm **Đọc**.
+- **P** mở cây nhẫn thuật, **K** xếp các chiêu đã học. **F5** là sân tập mượn chiêu tạm thời.
+- **Shift** để chạy. Chạm **Space** để nhảy, giữ rồi nhả để bật cao.
+- **Chuột trái** đánh nhẹ, **chuột phải** đánh nặng. Giữ chuột trái trên đất rồi nhả khi tay sáng để phá thủ. Giữ **E** và bấm **A, S hoặc D** để né. Khi bị đánh, bấm **X** để Thế Thân.
+
+Bản thử cá nhân, chơi một mình với nhân vật lưu trên máy. Các dịch vụ nhiều người chơi trong Sổ tay thuộc bản máy chủ. Khi gặp lỗi, hãy ghi lại phiên bản, địa điểm và thao tác ngay trước lỗi.
+
+Vui lòng chia sẻ đường dẫn phát hành. Các nhãn hiệu và tài sản của bên thứ ba thuộc về chủ sở hữu tương ứng.
